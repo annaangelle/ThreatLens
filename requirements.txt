@@ -1,0 +1,34 @@
+# --- Web Framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.1
+
+# --- Database ---
+SQLAlchemy==2.0.29
+psycopg2-binary==2.9.9      # PostgreSQL driver
+alembic==1.13.1             # For DB migrations
+
+# --- Authentication & Security ---
+python-jose==3.3.0          # JWT encoding/decoding
+bcrypt==4.1.3               # Password hashing
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1        # Environment variable loading
+
+# --- Machine Learning / NLP ---
+transformers==4.43.3        # Hugging Face Transformers
+torch==2.4.1                # PyTorch backend for Transformers
+scikit-learn==1.5.2
+pandas==2.2.3
+numpy==2.1.1
+
+# --- Utilities ---
+requests==2.32.3
+pydantic==2.8.2
+loguru==0.7.2               # Clean logging
+tqdm==4.66.4                # Progress bars for training
+
+# --- Testing ---
+pytest==8.3.3
+httpx==0.27.2
+
+# --- Optional (for serving model files, monitoring, etc.) ---
+starlette==0.37.2
